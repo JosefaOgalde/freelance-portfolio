@@ -1,0 +1,3 @@
+# The pipeline uses the Python 3.9+ standard library only.
+# Optional: run the test suite with pytest instead of unittest.
+pytest>=7.0

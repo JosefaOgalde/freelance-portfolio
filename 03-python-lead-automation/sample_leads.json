@@ -1,0 +1,61 @@
+[
+  {
+    "name": "Camila Reyes",
+    "email": "Camila.Reyes@Northwind-Demo.example",
+    "phone": "+56 9 5555 0101",
+    "company": "Northwind Outfitters (demo)",
+    "budget": 12000,
+    "timeline": "within 1 month",
+    "message": "We need a WooCommerce store rebuild before the spring season.",
+    "page_url": "https://andes-studio.example/landing?utm_source=google&utm_medium=cpc&utm_campaign=woo-rebuild"
+  },
+  {
+    "name": "Diego Fuentes",
+    "email": "diego@lumen-labs.example",
+    "phone": "(415) 555-0132",
+    "company": "Lumen Labs (demo)",
+    "budget": 4500,
+    "timeline": "2-3 months",
+    "message": "Looking for a landing page and CRM webhook integration.",
+    "page_url": "https://andes-studio.example/landing?utm_source=linkedin&utm_medium=social"
+  },
+  {
+    "name": "Camila Reyes",
+    "email": " camila.reyes@northwind-demo.example ",
+    "phone": "56955550101",
+    "company": "Northwind Outfitters (demo)",
+    "budget": 15000,
+    "timeline": "ASAP",
+    "message": "Following up - same project, higher budget confirmed.",
+    "utm_source": "newsletter"
+  },
+  {
+    "name": "Sofia Marín",
+    "email": "sofia@verde-cafe.example",
+    "phone": "+34 600 123 456",
+    "company": "Verde Café (demo)",
+    "budget": 900,
+    "timeline": "flexible",
+    "message": "Small refresh of our menu website.",
+    "page_url": "https://andes-studio.example/landing"
+  },
+  {
+    "name": "Invalid Entry",
+    "email": "not-an-email",
+    "phone": "123",
+    "company": "Ghost Co (demo)",
+    "budget": "lots",
+    "timeline": "soon",
+    "message": "This record should be rejected by validation."
+  },
+  {
+    "name": "Tomás Aguirre",
+    "email": "tomas@cobalt-works.example",
+    "phone": "+1 (212) 555-0188",
+    "company": "Cobalt Works (demo)",
+    "budget": "$7,500",
+    "timeline": "next quarter",
+    "message": "Need Python automation to sync form leads into our CRM.",
+    "page_url": "https://andes-studio.example/landing?utm_source=referral&utm_medium=partner"
+  }
+]
